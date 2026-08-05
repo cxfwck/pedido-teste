@@ -1,0 +1,32 @@
+<Pedido>
+  <id>1a5cb6e6-3787-41d8-bfca-3455f5fc1cbe</id>
+  <dataPedido>2026-08-05</dataPedido>
+  <valor>80000.0</valor>
+  <cliente>
+    <id>4dc5bdba-cfe2-4cfe-8678-0a7ee145dbdb</id>
+    <nome>Matheus Magalhães</nome>
+    <cpf>123.456.789-00</cpf>
+  </cliente>
+  <itensPedido>
+    <itensPedido>
+      <id>9b05dc62-cb20-44a3-a123-845185a1a944</id>
+      <produto>
+        <id>f1cf7a3e-80dc-4c8d-890d-cd0a438a0961</id>
+        <nome>Notebook Asus</nome>
+        <preco>4000.0</preco>
+      </produto>
+      <quantidade>10</quantidade>
+      <total>40000.0</total>
+    </itensPedido>
+    <itensPedido>
+      <id>741453e0-91ff-404f-9f2d-c334640367cc</id>
+      <produto>
+        <id>e1a71f1d-cba5-422e-8bb8-e7247bbc2556</id>
+        <nome>Monitor Acer</nome>
+        <preco>1000.0</preco>
+      </produto>
+      <quantidade>10</quantidade>
+      <total>10000.0</total>
+    </itensPedido>
+  </itensPedido>
+</Pedido>

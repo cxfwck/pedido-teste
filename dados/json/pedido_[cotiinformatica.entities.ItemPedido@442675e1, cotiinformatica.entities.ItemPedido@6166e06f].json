@@ -1,0 +1,29 @@
+{
+  "id" : "1a5cb6e6-3787-41d8-bfca-3455f5fc1cbe",
+  "dataPedido" : "2026-08-05",
+  "valor" : 80000.0,
+  "cliente" : {
+    "id" : "4dc5bdba-cfe2-4cfe-8678-0a7ee145dbdb",
+    "nome" : "Matheus Magalhães",
+    "cpf" : "123.456.789-00"
+  },
+  "itensPedido" : [ {
+    "id" : "9b05dc62-cb20-44a3-a123-845185a1a944",
+    "produto" : {
+      "id" : "f1cf7a3e-80dc-4c8d-890d-cd0a438a0961",
+      "nome" : "Notebook Asus",
+      "preco" : 4000.0
+    },
+    "quantidade" : 10,
+    "total" : 40000.0
+  }, {
+    "id" : "741453e0-91ff-404f-9f2d-c334640367cc",
+    "produto" : {
+      "id" : "e1a71f1d-cba5-422e-8bb8-e7247bbc2556",
+      "nome" : "Monitor Acer",
+      "preco" : 1000.0
+    },
+    "quantidade" : 10,
+    "total" : 10000.0
+  } ]
+}
